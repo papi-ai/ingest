@@ -224,7 +224,6 @@ describe('NativeIngestor', function () {
 
             expect(pathsOf($digest))->toBe(['a.php']);
 
-            unlink($root . '/linked');
             removeFixture($root);
             removeFixture($outside);
         });
